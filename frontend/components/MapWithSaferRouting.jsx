@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import { MapContainer, TileLayer, Polyline, CircleMarker } from "react-leaflet";
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
-import "../styles.css";
+import "../style.css";
 
 function MapWithSaferRouting() {
   const [origin, setOrigin] = useState(null);
